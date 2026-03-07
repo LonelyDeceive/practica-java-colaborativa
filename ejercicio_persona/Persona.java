@@ -1,3 +1,5 @@
+package ejercicio_persona;
+
 public class Persona {
     // 1. Definir los atributos (variables)
     private String nombre;
